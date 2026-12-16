@@ -1,1 +1,66 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
+        "fileHash": "sha256-05a14b414e843223626cbf06d2a07ab23f1efac0668af6302ae8a16ae4aee0e9",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 291279,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Anime"
+        ],
+        "version": 23004,
+        "internalName": "DiziPalOrijinal",
+        "description": "DiziPal Orijinal (dizipal1605.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/DiziPalOrijinal.cs3",
+        "name": "DiziPalOrijinal"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
+        "fileHash": "sha256-f14353854ed87de7cc1164e77b5115634afbf2b5bdf5a910153c57fd3cb3eb7b",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 291319,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Filmmodu",
+        "description": "Filmmodu (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Filmmodu.cs3",
+        "name": "Filmmodu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
+        "fileHash": "sha256-dd50245b6572f2e398119eae5e5b543377e417f7547bebf4a4579b691d1364c3",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 292429,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Movie",
+            "Anime",
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Sezocann1Paket",
+        "description": "2 siteli paket: DiziPal Orijinal, Filmmodu \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Sezocann1Paket.cs3",
+        "name": "Sezocann1Paket"
+    }
+]
