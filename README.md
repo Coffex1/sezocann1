@@ -15,6 +15,3 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Filmmodu — https://filmmodu.cafe
 - Hdfilmcehennemi cantv — https://www.hdfilmcehennemi.nl
 - JetFilmizle — https://jetfilmizle.ink
-
-## Paketler
-- cann: hdfilmcehennemicantv, filmmodu, dizipalorijinal
