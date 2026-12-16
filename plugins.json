@@ -23,6 +23,26 @@
         "name": "CannPaket"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
+        "fileHash": "sha256-3f7d0c4ce72bd33d5a5bd5594592743f30c2901c2fb72d805d4da5bb7103b9f4",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 291063,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "TvSeries"
+        ],
+        "version": 23001,
+        "internalName": "Dizipal",
+        "description": "Dizipal (dizipal1835.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Dizipal.cs3",
+        "name": "Dizipal"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
         "fileHash": "sha256-05a14b414e843223626cbf06d2a07ab23f1efac0668af6302ae8a16ae4aee0e9",
         "apiVersion": 1,
@@ -86,5 +106,28 @@
         "description": "Hdfilmcehennemi cantv (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/HdfilmcehennemiCantv.cs3",
         "name": "HdfilmcehennemiCantv"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.ink&sz=128",
+        "fileHash": "sha256-f15ce7f185c3759987f3a63b217004d7c864fd94dd983aa99fe5ba7b0c0a0252",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 291533,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 23004,
+        "internalName": "JetFilmizle",
+        "description": "JetFilmizle (jetfilmizle.ink) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/JetFilmizle.cs3",
+        "name": "JetFilmizle"
     }
 ]
