@@ -4,9 +4,9 @@
   "name": "Hdfilmcehennemi cantv",
   "mainUrl": "https://www.hdfilmcehennemi.nl",
   "lang": "tr",
-  "types": ["Movie", "TvSeries"],
+  "types": ["Movie", "TvSeries", "Anime", "Documentary"],
   "iconUrl": "",
-  "version": 1,
+  "version": 5,
   "headers": {},
   "search": {
     "url": "{mainUrl}/search?q={query}",
