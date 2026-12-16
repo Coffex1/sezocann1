@@ -1,5 +1,28 @@
 [
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-37c071b70dd970b8f275ee930422498c990fd07b48e7847f6097b5705cd0b4a2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 292976,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 23001,
+        "internalName": "CannPaket",
+        "description": "3 siteli paket: Hdfilmcehennemi cantv, Filmmodu, DiziPal Orijinal \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/CannPaket.cs3",
+        "name": "CannPaket"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
         "fileHash": "sha256-05a14b414e843223626cbf06d2a07ab23f1efac0668af6302ae8a16ae4aee0e9",
         "apiVersion": 1,
@@ -42,11 +65,11 @@
         "name": "Filmmodu"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
-        "fileHash": "sha256-dd50245b6572f2e398119eae5e5b543377e417f7547bebf4a4579b691d1364c3",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+        "fileHash": "sha256-ad621a0a37d87d782081ba937efd98362b543f187418047c708ecff3267603ed",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 292429,
+        "fileSize": 291559,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -54,13 +77,14 @@
         ],
         "tvTypes": [
             "Movie",
+            "TvSeries",
             "Anime",
-            "TvSeries"
+            "Documentary"
         ],
-        "version": 23001,
-        "internalName": "Sezocann1Paket",
-        "description": "2 siteli paket: DiziPal Orijinal, Filmmodu \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Sezocann1Paket.cs3",
-        "name": "Sezocann1Paket"
+        "version": 23005,
+        "internalName": "HdfilmcehennemiCantv",
+        "description": "Hdfilmcehennemi cantv (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/HdfilmcehennemiCantv.cs3",
+        "name": "HdfilmcehennemiCantv"
     }
 ]
