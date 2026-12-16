@@ -12,6 +12,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 ## Siteler
 - **DiziPal Orijinal** — https://dizipal1605.com
 - **Filmmodu** — https://filmmodu.cafe
+- **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
 
 ## Paketler
 - **Sezocann1**: dizipalorijinal, filmmodu
