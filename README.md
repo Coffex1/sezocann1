@@ -15,4 +15,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 - **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
 
 ## Paketler
-- **Sezocann1**: dizipalorijinal, filmmodu
+- **cann**: hdfilmcehennemicantv, filmmodu, dizipalorijinal
