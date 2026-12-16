@@ -1,28 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-37c071b70dd970b8f275ee930422498c990fd07b48e7847f6097b5705cd0b4a2",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 292976,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "Coffex1"
-        ],
-        "tvTypes": [
-            "Movie",
-            "TvSeries",
-            "Anime",
-            "Documentary"
-        ],
-        "version": 23001,
-        "internalName": "CannPaket",
-        "description": "3 siteli paket: Hdfilmcehennemi cantv, Filmmodu, DiziPal Orijinal \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/CannPaket.cs3",
-        "name": "CannPaket"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
         "fileHash": "sha256-3f7d0c4ce72bd33d5a5bd5594592743f30c2901c2fb72d805d4da5bb7103b9f4",
         "apiVersion": 1,
@@ -129,5 +106,28 @@
         "description": "JetFilmizle (jetfilmizle.ink) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/JetFilmizle.cs3",
         "name": "JetFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
+        "fileHash": "sha256-8e4ecfcc91c11d9948d87c5a5b375db025c6812ad6993a4bfaf95da2c3002cbd",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 294041,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie",
+            "Anime",
+            "Documentary"
+        ],
+        "version": 23001,
+        "internalName": "SezoPaket",
+        "description": "5 siteli paket: Dizipal, DiziPal Orijinal, Filmmodu, Hdfilmcehennemi cantv, JetFilmizle \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/SezoPaket.cs3",
+        "name": "SezoPaket"
     }
 ]
