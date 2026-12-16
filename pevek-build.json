@@ -1,14 +1,16 @@
 {
-  "builtAt": "2026-12-16T19:40:34.125Z",
+  "builtAt": "2026-12-16T20:08:33.114Z",
   "repo": "Coffex1/sezocann1",
-  "sites": 3,
+  "sites": 5,
   "bundles": 1,
   "cloudstreamModules": [
+    "Dizipal",
     "DiziPalOrijinal",
     "Filmmodu",
     "HdfilmcehennemiCantv",
+    "JetFilmizle",
     "CannPaket"
   ],
-  "nuvioProviders": 3,
+  "nuvioProviders": 5,
   "errors": []
 }

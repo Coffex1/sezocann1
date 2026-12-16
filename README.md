@@ -10,9 +10,11 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/Coffex1/sezoca
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/sezocann1/builds/manifest.json`
 
 ## Siteler
+- **Dizipal** — https://dizipal1835.com
 - **DiziPal Orijinal** — https://dizipal1605.com
 - **Filmmodu** — https://filmmodu.cafe
 - **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
+- **JetFilmizle** — https://jetfilmizle.ink
 
 ## Paketler
 - **cann**: hdfilmcehennemicantv, filmmodu, dizipalorijinal

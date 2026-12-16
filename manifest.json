@@ -5,6 +5,27 @@
   "author": "Coffex1",
   "scrapers": [
     {
+      "id": "dizipal",
+      "name": "Dizipal",
+      "description": "dizipal1835.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.1",
+      "author": "Coffex1",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizipal.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizipalorijinal",
       "name": "DiziPal Orijinal",
       "description": "dizipal1605.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
@@ -61,6 +82,28 @@
       "filename": "providers/hdfilmcehennemicantv.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "jetfilmizle",
+      "name": "JetFilmizle",
+      "description": "jetfilmizle.ink — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "23.0.4",
+      "author": "Coffex1",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/jetfilmizle.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.ink&sz=128",
       "contentLanguage": [
         "tr"
       ],
