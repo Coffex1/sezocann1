@@ -9,9 +9,10 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/sezocann1/builds/manifest.json`
 
-## Siteler (2)
+## Siteler (3)
 - DiziPal Orijinal — https://dizipal1605.com
 - Filmmodu — https://filmmodu.cafe
+- Hdfilmcehennemi cantv — https://www.hdfilmcehennemi.nl
 
 ## Paketler
 - Sezocann1: dizipalorijinal, filmmodu
