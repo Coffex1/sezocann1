@@ -15,4 +15,4 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 - Hdfilmcehennemi cantv — https://www.hdfilmcehennemi.nl
 
 ## Paketler
-- Sezocann1: dizipalorijinal, filmmodu
+- cann: hdfilmcehennemicantv, filmmodu, dizipalorijinal
