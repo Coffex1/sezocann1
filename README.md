@@ -19,4 +19,4 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 - **JetFilmizle** — https://jetfilmizle.ink
 
 ## Paketler
-- **sezo**: dizipal, dizipalorijinal, filmmodu, hdfilmcehennemicantv, jetfilmizle
+- **can**: dizibox2, dizipal, dizipalorijinal, filmmodu, hdfilmcehennemicantv, jetfilmizle, dizibox
