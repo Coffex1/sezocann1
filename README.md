@@ -10,6 +10,7 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/Coffex1/sezoca
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/sezocann1/builds/manifest.json`
 
 ## Siteler
+- **DiziBox** — https://ddizibox.icu
 - **Dizipal** — https://dizipal1835.com
 - **DiziPal Orijinal** — https://dizipal1605.com
 - **Filmmodu** — https://filmmodu.cafe

@@ -1,14 +1,36 @@
 {
   "name": "SEZAİCANN1 Dizi Flm",
-  "version": "2026.12.16",
+  "version": "2026.12.17",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "Coffex1",
   "scrapers": [
     {
+      "id": "dizibox",
+      "name": "DiziBox",
+      "description": "ddizibox.icu — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.2",
+      "author": "Coffex1",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/dizibox.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizipal",
       "name": "Dizipal",
       "description": "dizipal1835.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.1",
+      "version": "28.0.1",
       "author": "Coffex1",
       "supportedTypes": [
         "tv"
@@ -29,7 +51,7 @@
       "id": "dizipalorijinal",
       "name": "DiziPal Orijinal",
       "description": "dizipal1605.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.4",
+      "version": "28.0.4",
       "author": "Coffex1",
       "supportedTypes": [
         "movie",
@@ -51,7 +73,7 @@
       "id": "filmmodu",
       "name": "Filmmodu",
       "description": "filmmodu.cafe — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.1",
+      "version": "28.0.1",
       "author": "Coffex1",
       "supportedTypes": [
         "movie",
@@ -73,7 +95,7 @@
       "id": "hdfilmcehennemicantv",
       "name": "Hdfilmcehennemi cantv",
       "description": "hdfilmcehennemi.nl — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.5",
+      "version": "28.0.5",
       "author": "Coffex1",
       "supportedTypes": [
         "movie",
@@ -95,7 +117,7 @@
       "id": "jetfilmizle",
       "name": "JetFilmizle",
       "description": "jetfilmizle.ink — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "23.0.4",
+      "version": "28.0.4",
       "author": "Coffex1",
       "supportedTypes": [
         "movie",
