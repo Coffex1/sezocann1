@@ -1,10 +1,31 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
-        "fileHash": "sha256-3f7d0c4ce72bd33d5a5bd5594592743f30c2901c2fb72d805d4da5bb7103b9f4",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
+        "fileHash": "sha256-6422d3d10e9dbb046a71878685b1f30606906dfece7d92282705e31346b96eee",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 291063,
+        "fileSize": 330962,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 28002,
+        "internalName": "DiziBox",
+        "description": "DiziBox (ddizibox.icu) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/DiziBox.cs3",
+        "name": "DiziBox"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
+        "fileHash": "sha256-e880c80053e55dc40d9f81863c362d0f0770aca70c208019ecf027544e301623",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 330962,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -13,7 +34,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 28001,
         "internalName": "Dizipal",
         "description": "Dizipal (dizipal1835.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Dizipal.cs3",
@@ -21,10 +42,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1605.com&sz=128",
-        "fileHash": "sha256-05a14b414e843223626cbf06d2a07ab23f1efac0668af6302ae8a16ae4aee0e9",
+        "fileHash": "sha256-3266b57de2a7375d82d8b83691b3aa98b2693a27f6a84559ca84b44615d30afe",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 291279,
+        "fileSize": 331215,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -34,7 +55,7 @@
             "Movie",
             "Anime"
         ],
-        "version": 23004,
+        "version": 28004,
         "internalName": "DiziPalOrijinal",
         "description": "DiziPal Orijinal (dizipal1605.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/DiziPalOrijinal.cs3",
@@ -42,10 +63,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=filmmodu.cafe&sz=128",
-        "fileHash": "sha256-f14353854ed87de7cc1164e77b5115634afbf2b5bdf5a910153c57fd3cb3eb7b",
+        "fileHash": "sha256-420065597dc369730b88fb7fcdfdaa67451de9182e6ace4bc8f308c74cd88459",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 291319,
+        "fileSize": 331254,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -55,7 +76,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 23001,
+        "version": 28001,
         "internalName": "Filmmodu",
         "description": "Filmmodu (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Filmmodu.cs3",
@@ -63,10 +84,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
-        "fileHash": "sha256-ad621a0a37d87d782081ba937efd98362b543f187418047c708ecff3267603ed",
+        "fileHash": "sha256-d10e941d866536ecda7bfc189d2f135050be8b168a79ed4e1268b347e54a6e79",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 291559,
+        "fileSize": 331553,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -78,7 +99,7 @@
             "Anime",
             "Documentary"
         ],
-        "version": 23005,
+        "version": 28005,
         "internalName": "HdfilmcehennemiCantv",
         "description": "Hdfilmcehennemi cantv (hdfilmcehennemi.nl) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/HdfilmcehennemiCantv.cs3",
@@ -86,10 +107,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.ink&sz=128",
-        "fileHash": "sha256-f15ce7f185c3759987f3a63b217004d7c864fd94dd983aa99fe5ba7b0c0a0252",
+        "fileHash": "sha256-f911c68896e5d837f35d134f00ba549d1688e7c01d2c6a56c086c40f9f57de08",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 291533,
+        "fileSize": 331445,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -101,7 +122,7 @@
             "Anime",
             "Documentary"
         ],
-        "version": 23004,
+        "version": 28004,
         "internalName": "JetFilmizle",
         "description": "JetFilmizle (jetfilmizle.ink) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/JetFilmizle.cs3",
@@ -109,10 +130,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=dizipal1835.com&sz=128",
-        "fileHash": "sha256-8e4ecfcc91c11d9948d87c5a5b375db025c6812ad6993a4bfaf95da2c3002cbd",
+        "fileHash": "sha256-cabe162fae705564fce4df25ed676c44f3a009f87224e2bd17c6089e82198448",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 294041,
+        "fileSize": 333933,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -124,7 +145,7 @@
             "Anime",
             "Documentary"
         ],
-        "version": 23001,
+        "version": 28001,
         "internalName": "SezoPaket",
         "description": "5 siteli paket: Dizipal, DiziPal Orijinal, Filmmodu, Hdfilmcehennemi cantv, JetFilmizle \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/SezoPaket.cs3",
