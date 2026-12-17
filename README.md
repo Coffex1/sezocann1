@@ -11,6 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 
 ## Siteler
 - **DiziBox** — https://ddizibox.icu
+- **DiziBOX 2** — https://www.dizibox.live
 - **Dizipal** — https://dizipal1835.com
 - **DiziPal Orijinal** — https://dizipal1605.com
 - **Filmmodu** — https://filmmodu.cafe

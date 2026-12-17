@@ -27,6 +27,27 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizibox2",
+      "name": "DiziBOX 2",
+      "description": "dizibox.live — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Coffex1",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dizibox2.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "dizipal",
       "name": "Dizipal",
       "description": "dizipal1835.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
