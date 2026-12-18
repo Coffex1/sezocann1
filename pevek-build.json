@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-18T19:58:56.774Z",
+  "builtAt": "2026-12-18T20:07:32.894Z",
   "repo": "Coffex1/sezocann1",
-  "sites": 9,
+  "sites": 10,
   "bundles": 0,
   "cloudstreamModules": [
     "ATV",
@@ -10,11 +10,12 @@
     "Dizipal",
     "DiziPalOrijinal",
     "Filmmodu",
+    "GEILTO",
     "HdfilmcehennemiCantv",
     "JetFilmizle",
     "Tabii"
   ],
-  "nuvioProviders": 9,
+  "nuvioProviders": 10,
   "errors": [],
   "nuvioLive": {
     "written": false,

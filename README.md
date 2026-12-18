@@ -16,6 +16,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 - **Dizipal** — https://dizipal1835.com
 - **DiziPal Orijinal** — https://dizipal1605.com
 - **Filmmodu** — https://filmmodu.cafe
+- **GEIL.TO** — https://geil.to
 - **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
 - **JetFilmizle** — https://jetfilmizle.ink
 - **tabii** — https://www.tabii.com
