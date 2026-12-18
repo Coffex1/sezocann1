@@ -1,9 +1,10 @@
 {
-  "builtAt": "2026-12-18T08:57:21.227Z",
+  "builtAt": "2026-12-18T09:02:41.626Z",
   "repo": "Coffex1/sezocann1",
-  "sites": 8,
+  "sites": 9,
   "bundles": 1,
   "cloudstreamModules": [
+    "ATV",
     "DiziBox",
     "DiziBOX2",
     "Dizipal",
@@ -14,7 +15,7 @@
     "Tabii",
     "CanPaket"
   ],
-  "nuvioProviders": 8,
+  "nuvioProviders": 9,
   "errors": [],
   "nuvioLive": {
     "written": false,
