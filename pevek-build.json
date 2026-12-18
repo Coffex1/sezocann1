@@ -1,8 +1,8 @@
 {
-  "builtAt": "2026-12-18T09:05:43.461Z",
+  "builtAt": "2026-12-18T19:58:56.774Z",
   "repo": "Coffex1/sezocann1",
   "sites": 9,
-  "bundles": 1,
+  "bundles": 0,
   "cloudstreamModules": [
     "ATV",
     "DiziBox",
@@ -12,8 +12,7 @@
     "Filmmodu",
     "HdfilmcehennemiCantv",
     "JetFilmizle",
-    "Tabii",
-    "CanPaket"
+    "Tabii"
   ],
   "nuvioProviders": 9,
   "errors": [],
