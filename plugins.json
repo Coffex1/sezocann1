@@ -125,10 +125,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=geil.to&sz=128",
-        "fileHash": "sha256-bd93ae5502f108c940c10e650fedcc7652bc600fafe5b8aaf1d9a27998f689d2",
+        "fileHash": "sha256-cccc21ad03b340057cc12dc87ec08c31431b1fc3c8d6201bf3961eccd029c5d0",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 330885,
+        "fileSize": 330925,
         "status": 1,
         "language": "en",
         "authors": [
@@ -137,7 +137,7 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 28001,
+        "version": 28009,
         "internalName": "GEILTO",
         "description": "GEIL.TO (geil.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/GEILTO.cs3",
