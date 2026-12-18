@@ -1,6 +1,6 @@
 {
   "name": "SEZAİCANN1 Dizi Flm",
-  "version": "2026.12.17",
+  "version": "2026.12.18",
   "description": "Pêvek ile üretilmiş CloudStream ve Nuvio eklentileri · Pêvek ile yapılmıştır",
   "author": "Coffex1",
   "scrapers": [
@@ -147,6 +147,27 @@
       "filename": "providers/jetfilmizle.js",
       "enabled": true,
       "logo": "https://www.google.com/s2/favicons?domain=jetfilmizle.ink&sz=128",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "tabii",
+      "name": "tabii",
+      "description": "tabii.com — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "version": "28.0.1",
+      "author": "Coffex1",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/tabii.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=tabii.com&sz=128",
       "contentLanguage": [
         "tr"
       ],

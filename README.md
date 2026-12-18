@@ -17,6 +17,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 - **Filmmodu** — https://filmmodu.cafe
 - **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
 - **JetFilmizle** — https://jetfilmizle.ink
+- **tabii** — https://www.tabii.com
 
 ## Paketler
 - **can**: dizibox2, dizipal, dizipalorijinal, filmmodu, hdfilmcehennemicantv, jetfilmizle, dizibox
