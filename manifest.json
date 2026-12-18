@@ -138,9 +138,10 @@
       "id": "geilto",
       "name": "GEIL.TO",
       "description": "geil.to — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-      "version": "28.0.2",
+      "version": "28.0.7",
       "author": "Coffex1",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
       "filename": "providers/geilto.js",
