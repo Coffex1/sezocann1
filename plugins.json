@@ -21,29 +21,6 @@
         "name": "ATV"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibox.live&sz=128",
-        "fileHash": "sha256-a17f8a152d9cc94f8efec12b10617b92e5df481881d78cf7cf795980dd5b8265",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
-        "fileSize": 334321,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "Coffex1"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie",
-            "Anime",
-            "Documentary"
-        ],
-        "version": 28001,
-        "internalName": "CanPaket",
-        "description": "7 siteli paket: DiziBOX 2, Dizipal, DiziPal Orijinal, Filmmodu, Hdfilmcehennemi cantv, JetFilmizle, DiziBox \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
-        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/CanPaket.cs3",
-        "name": "CanPaket"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.icu&sz=128",
         "fileHash": "sha256-6422d3d10e9dbb046a71878685b1f30606906dfece7d92282705e31346b96eee",
         "apiVersion": 1,
@@ -145,6 +122,26 @@
         "description": "Filmmodu (filmmodu.cafe) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Filmmodu.cs3",
         "name": "Filmmodu"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=geil.to&sz=128",
+        "fileHash": "sha256-bd93ae5502f108c940c10e650fedcc7652bc600fafe5b8aaf1d9a27998f689d2",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 330885,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 28001,
+        "internalName": "GEILTO",
+        "description": "GEIL.TO (geil.to) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/GEILTO.cs3",
+        "name": "GEILTO"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.nl&sz=128",
