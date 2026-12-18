@@ -170,5 +170,25 @@
         "description": "JetFilmizle (jetfilmizle.ink) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
         "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/JetFilmizle.cs3",
         "name": "JetFilmizle"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=tabii.com&sz=128",
+        "fileHash": "sha256-fde0a11b9c9bb2c15d30374ae5eae3b88378a28ad12fa2088c30fdefac285c98",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/Coffex1/sezocann1",
+        "fileSize": 330934,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "Coffex1"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 28001,
+        "internalName": "Tabii",
+        "description": "tabii (tabii.com) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/Coffex1/sezocann1/builds/Tabii.cs3",
+        "name": "Tabii"
     }
 ]
