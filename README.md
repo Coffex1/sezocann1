@@ -19,5 +19,6 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/Coffex1/se
 - **GEIL.TO** — https://geil.to
 - **Hdfilmcehennemi cantv** — https://www.hdfilmcehennemi.nl
 - **JetFilmizle** — https://jetfilmizle.ink
+- **Selcukflix** — https://selcukflix.app
 - **tabii** — https://www.tabii.com
 
